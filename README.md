@@ -1,4 +1,4 @@
-\# M365 License Audit
+# M365 License Audit
 
 
 
@@ -6,7 +6,7 @@ Detects users with an assigned license, flagging those who have been inactive fo
 
 
 
-\## Usage
+## Usage
 
 
 
@@ -14,7 +14,7 @@ python report.py
 
 
 
-\## Output
+## Output
 
 
 
