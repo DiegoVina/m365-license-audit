@@ -1,0 +1,5 @@
+userPrincipalName,accountEnabled,lastSignInDateTime,license
+ana.garcia@empresa.com,True,2026-12-01,ENTERPRISEPACK
+luis.perez@empresa.com,True,2026-11-20,ENTERPRISEPACK
+maria.soto@empresa.com,False,2026-08-15,ENTERPRISEPACK
+carlos.ruiz@empresa.com,True,2026-12-02,F0
