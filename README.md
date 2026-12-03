@@ -1,3 +1,5 @@
+![CI](https://github.com/DiegoVina/m365-license-audit/actions/workflows/ci.yml/badge.svg)
+
 # M365 License Audit
 
 
